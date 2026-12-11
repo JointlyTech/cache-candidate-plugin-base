@@ -1,3 +1,9 @@
+#### 2.1.3 (2026-12-11)
+
+##### Chores
+
+* **deps:**  massive update 2026-12 ([#7](https://github.com/JointlyTech/cache-candidate-plugin-base/pull/7)) ([19b35c99](https://github.com/JointlyTech/cache-candidate-plugin-base/commit/19b35c9956076205989415d3b80dec8b3a989dc0))
+
 #### 2.1.2 (2026-10-07)
 
 ##### Chores
